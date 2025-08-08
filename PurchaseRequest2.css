@@ -1,0 +1,69 @@
+html, body {
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  height: 100%; /* Ensure full height for both html and body */
+}
+
+body {
+  background-color: #eaeaea; /* Background color for the whole page */
+  overflow: hidden; /* Prevent body scrolling */
+}
+
+.grocery-container {
+  width: 100%; /* Full width */
+  height: 100vh; /* Set height to viewport height */
+  padding: 20px; /* Padding for inner content */
+  background-color: #f4f4f4; /* Background color for the container */
+  border-radius: 0; /* Remove border radius for full coverage */
+  box-shadow: none; /* Remove shadow for a cleaner edge */
+  overflow-y: auto; /* Enable vertical scrolling within the container */
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px; /* Space below the header */
+}
+
+.grocery-list {
+  list-style-type: none; /* Remove list styling */
+  padding: 0; /* Remove padding from list */
+}
+
+.grocery-item {
+  display: flex; /* Flexbox for item layout */
+  justify-content: space-between; /* Space between name and controls */
+  align-items: center; /* Center items vertically */
+  padding: 10px; /* Padding for item */
+  border-bottom: 1px solid #ccc; /* Border between items */
+}
+
+.grocery-name {
+  font-size: 18px; /* Font size for grocery name */
+  color: #333; /* Color for grocery name */
+}
+
+.quantity-controls {
+  display: flex; /* Flexbox for quantity controls */
+  align-items: center; /* Center controls vertically */
+}
+
+.decrement-btn, .increment-btn {
+  background-color: #007bff; /* Button color */
+  color: white; /* Button text color */
+  border: none; /* No border */
+  padding: 8px 12px; /* Button padding */
+  margin: 0 5px; /* Space between buttons */
+  cursor: pointer; /* Pointer cursor for buttons */
+  border-radius: 4px; /* Rounded corners */
+}
+
+.decrement-btn:disabled, .increment-btn:disabled {
+  background-color: #ccc; /* Disabled button color */
+}
+
+.quantity {
+  font-size: 16px; /* Font size for quantity */
+  width: 40px; /* Fixed width for quantity display */
+  text-align: center; /* Center text */
+}
